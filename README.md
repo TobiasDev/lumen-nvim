@@ -13,10 +13,10 @@ Plug 'TobiasDev/lumen-nvim'
 ```
 
 ## Usage
-Add this to your `init.lua` or `init.vim`:
+Add this to your `init.lua`:
 
 ```lua
-colorscheme lumen
+vim.cmd.colorscheme('lumen')
 ```
 
 ## Features
