@@ -30,6 +30,3 @@ Lumen isn't just for Neovim. Check out the [Lumen Theme Suite](https://github.co
 * WezTerm
 * Fish Shell Colors
 * Rofi Themes
-
-```
-
